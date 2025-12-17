@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Suite">
+
+<listeners>
+<listener class-name="testResources.Listeners"></listener>
+</listeners>
+
+
+<groups>
+<run>
+<include name="ErrorValidation"></include>
+</run>
+</groups>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="testPackage.ErrorValidationForLoginPage"/>
+      <class name="testPackage.OrderItem"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

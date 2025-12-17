@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-12T10:21:58 IST" name="Default suite" finished-at="2025-12-12T10:22:56 IST" duration-ms="58014">
+    <groups>
+    </groups>
+    <test started-at="2025-12-12T10:21:58 IST" name="Default test" finished-at="2025-12-12T10:22:56 IST" duration-ms="58014">
+      <class name="testPackage.OrderItem">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:21:59 IST" name="launchApplication" finished-at="2025-12-12T10:22:12 IST" duration-ms="12654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderItem(java.util.HashMap)[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:12 IST" name="OrderItem" data-provider="getData" finished-at="2025-12-12T10:22:24 IST" duration-ms="11925" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{productname=iphone 13 pro, password=kousi@2025, email=koushalyab99@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderItem -->
+        <test-method is-config="true" signature="driverClose()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:24 IST" name="driverClose" finished-at="2025-12-12T10:22:26 IST" duration-ms="2720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverClose -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:26 IST" name="launchApplication" finished-at="2025-12-12T10:22:30 IST" duration-ms="3823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="OrderItem(java.util.HashMap)[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:30 IST" name="OrderItem" data-provider="getData" finished-at="2025-12-12T10:22:35 IST" duration-ms="5185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{productname=ADIDAS ORIGINAL, password=kousi@2025, email=koushalyab99@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrderItem -->
+        <test-method is-config="true" signature="driverClose()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:35 IST" name="driverClose" finished-at="2025-12-12T10:22:38 IST" duration-ms="2525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverClose -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:38 IST" name="launchApplication" finished-at="2025-12-12T10:22:43 IST" duration-ms="4848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistory(java.util.HashMap)[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:43 IST" name="orderHistory" data-provider="getData" finished-at="2025-12-12T10:22:44 IST" depends-on-methods="testPackage.OrderItem.OrderItem" duration-ms="1631" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{productname=iphone 13 pro, password=kousi@2025, email=koushalyab99@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistory -->
+        <test-method is-config="true" signature="driverClose()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:44 IST" name="driverClose" finished-at="2025-12-12T10:22:47 IST" duration-ms="2504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverClose -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:47 IST" name="launchApplication" finished-at="2025-12-12T10:22:52 IST" duration-ms="4919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistory(java.util.HashMap)[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:52 IST" name="orderHistory" data-provider="getData" finished-at="2025-12-12T10:22:53 IST" depends-on-methods="testPackage.OrderItem.OrderItem" duration-ms="1503" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{productname=ADIDAS ORIGINAL, password=kousi@2025, email=koushalyab99@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistory -->
+        <test-method is-config="true" signature="driverClose()[pri:0, instance:testPackage.OrderItem@31190526]" started-at="2025-12-12T10:22:53 IST" name="driverClose" finished-at="2025-12-12T10:22:56 IST" duration-ms="2863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverClose -->
+      </class> <!-- testPackage.OrderItem -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
